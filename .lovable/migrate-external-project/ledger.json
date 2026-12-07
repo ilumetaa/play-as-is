@@ -1,0 +1,37 @@
+[
+  {
+    "capability": "SMASHDOWN game code and gameplay",
+    "source": "Uploaded smashdown.zip",
+    "outcome": "migrate",
+    "status": "verified",
+    "next_action": "None. Original game files are byte-identical to the upload."
+  },
+  {
+    "capability": "Procedural graphics and game styling",
+    "source": "src/game and source stylesheets",
+    "outcome": "migrate",
+    "status": "verified",
+    "next_action": "None. Menu and live 3D gameplay render with the original styles and font."
+  },
+  {
+    "capability": "Local settings persistence",
+    "source": "Browser localStorage in src/game/smashdown.js",
+    "outcome": "migrate",
+    "status": "verified",
+    "next_action": "None. Original browser-local settings code is unchanged."
+  },
+  {
+    "capability": "Database, records, and user accounts",
+    "source": "Inspection found none",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": "None."
+  },
+  {
+    "capability": "Runtime verification",
+    "source": "Uploaded game",
+    "outcome": "verify",
+    "status": "verified",
+    "next_action": "None. Menu, game start, movement input, and attack input were exercised without browser errors."
+  }
+]
